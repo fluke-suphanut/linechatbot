@@ -18,7 +18,7 @@ Portfolio: https://suphanut.pages.dev
 
 ## Why
 
-The slide deck in this repo (`project line chat bot.pdf`) presents it as a university project titled "Development of EEBot for Public Relations of the Department of Electrical Engineering". The bot answers questions about the department in LINE. It gives fixed answers for common requests and uses retrieval from a text file for other questions.
+This is a university project titled "Development of EEBot for Public Relations of the Department of Electrical Engineering". The bot answers questions about the department in LINE. It gives fixed answers for common requests and uses retrieval from a text file for other questions.
 
 ## Tech stack
 
@@ -78,7 +78,6 @@ The third answer is illustrative. The real answer depends on your `text02new.txt
 ## Project structure
 
 - `chatbot.py`: the Flask app, the LINE handlers, and the retrieval chain.
-- `project line chat bot.pdf`: the project slide deck.
 - `docs/banner.png`: the banner image.
 
 ## Limits
