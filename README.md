@@ -1,5 +1,7 @@
 # Line Chatbot with LangChain & Ollama
 
+![แบนเนอร์: กล่องข้อความสีเหลืองและหมุดแผนที่สีแดงเหนือหนังสือที่เปิดอยู่](docs/banner.png)
+
 โปรเจคนี้เป็น **LINE Chatbot** ที่สามารถตอบกลับข้อความผู้ใช้ได้ทั้งข้อความปกติและข้อความที่อิงกับความรู้จากไฟล์เอกสาร (Text File) โดยใช้ **LangChain**, **Chroma Vectorstore**, และ **Ollama LLM (LLaMA 3.2)**
 
 ## Features
