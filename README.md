@@ -72,21 +72,19 @@ LINE platform
 
 4. Add your LINE channel secret and channel access token. The code does not read environment variables. Replace the placeholder values of `channel_secret` and `channel_access_token` near the top of `chatbot.py`. Do not commit real values.
 
-5. Fix the module name check. As committed, `chatbot.py` uses `_name_` and `_main_` where Python expects `__name__` and `__main__`. Python stops with a `NameError` at `Flask(_name_)` until you change both lines.
-
-6. Start the app. Flask listens on port 5000 by default.
+5. Start the app. Flask listens on port 5000 by default.
 
    ```bash
    python chatbot.py
    ```
 
-7. Expose the app over HTTPS, for example with ngrok:
+6. Expose the app over HTTPS, for example with ngrok:
 
    ```bash
    ngrok http 5000
    ```
 
-8. In the LINE Developers Console, set the **Webhook URL** to the HTTPS URL from ngrok.
+7. In the LINE Developers Console, set the **Webhook URL** to the HTTPS URL from ngrok.
 
 ## Configuration
 
@@ -113,6 +111,7 @@ The third answer is illustrative. The real answer depends on your `text02new.txt
 ## Project Structure
 
 - `chatbot.py`: the Flask app, the LINE handlers, and the retrieval chain.
+- `.gitignore`: Files that Git does not track.
 
 ## Testing & Evaluation
 
@@ -137,7 +136,6 @@ The app has no logging setup and no health endpoint. It prints the text of each 
 
 | Symptom | Fix |
 | --- | --- |
-| `NameError` at `Flask(_name_)` | Change `_name_` and `_main_` to `__name__` and `__main__` (see [Quick Start](#quick-start), step 5). |
 | The app fails at startup because it cannot find `text02new.txt` | Put `text02new.txt` in the folder where you start the app. |
 | An import error for `gpt4all` | Install it with `pip install gpt4all`. |
 | The bot does not reply to other questions | Check that Ollama is running and that `llama3.2:3b` is pulled. |
@@ -145,7 +143,6 @@ The app has no logging setup and no health endpoint. It prints the text of each 
 
 ## Known Limitations
 
-- As committed, the script does not start, because of the `_name_` and `_main_` typos (see [Quick Start](#quick-start), step 5).
 - The LINE credentials are hard-coded placeholders. The code has no `.env` or environment variable support.
 - `text02new.txt` is not in the repo. Without it, the app fails at startup.
 - The vector store lives in memory. The app rebuilds it at every start.
@@ -165,6 +162,6 @@ Portfolio: https://suphanut.pages.dev
 
 ## License & Ownership
 
-This repository has no licence file, so default copyright applies.
+No licence file; all rights reserved by the author.
 
 Maintained by fluke-suphanut.
