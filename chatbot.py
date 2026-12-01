@@ -24,7 +24,7 @@ channel_access_token = "your_line_channel_access_token"
 line_bot_api = LineBotApi(channel_access_token)
 handler = WebhookHandler(channel_secret)
 
-app = Flask(_name_)
+app = Flask(__name__)
 app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_host=1, x_proto=1)
 @app.route("/", methods=["GET","POST"])
 def home():
@@ -114,5 +114,5 @@ def handle_text_message(event):
 @app.route('/static/<path:path>')
 def send_static_content(path):
     return send_from_directory('static', path)        
-if _name_ == "_main_":          
+if __name__ == "__main__":          
     app.run()
