@@ -113,7 +113,6 @@ The third answer is illustrative. The real answer depends on your `text02new.txt
 ## Project Structure
 
 - `chatbot.py`: the Flask app, the LINE handlers, and the retrieval chain.
-- `docs/banner.png`: the banner image (not shown in this README).
 
 ## Testing & Evaluation
 
